@@ -1,0 +1,16 @@
+# Тестовое заполнение табличных списков
+# Для использования значений по умолчанию: table_list default
+# Для добавления тестового заполнения: table_list {"TL_NAME": [{"field":"value"}]}
+
+table_list default
+table_list {}
+
+# Ожидаемый результат
+# Пример: expect table_list {"TL_NAME": [{"field":"value"}]}
+# Пример: expect 1 {"field":"value"}
+
+expect table_list {}
+expect 1 {}
+
+# Тестовые события
+
